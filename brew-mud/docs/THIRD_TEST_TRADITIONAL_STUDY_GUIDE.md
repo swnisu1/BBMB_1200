@@ -263,9 +263,3 @@ Answer these without using the preceding notes. Questions 1–16 emphasize recal
 23. Regular drinking induces CYP2E1, which converts acetaminophen into a reactive compound that binds liver and kidney proteins, raising the risk of liver damage.
 24. On an empty stomach, alcohol moves quickly into the small intestine, so less first-pass metabolism occurs and blood alcohol is higher. The wake-up comes from a glutamine rebound once alcohol leaves the body. Low blood glucose (from NADH and the skipped meal), dehydration (from vasopressin inhibition), and lingering acetate all worsen the hangover.
 25. The study is observational. Self-reported intake and other differences between the groups could explain the result, so it cannot show that drinking causes better health.
-
-## Final integration check
-
-You are ready when you can explain this chain in your own words:
-
-**Female hop cones grown from rhizome clones in a dry climate → alpha acids isomerized by the boil into bitter iso-alpha acids, with late and dry hops adding aroma oils → hop acids that inhibit Gram-positive bacteria but not yeast, and that skunk in light → breeding for alpha acids, then disease resistance and aroma → ethanol oxidized by ADH and ALDH, and by CYP2E1 when induced → excess NADH causing low blood sugar and fatty liver → GABA, vasopressin, and acetate effects in intoxication and hangovers → long-term liver, brain, and cancer risks from heavy drinking.**
