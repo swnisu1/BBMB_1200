@@ -17,3 +17,11 @@
 - **Study guide:** `brew-mud/docs/BBMB_1200_Second_Test_Study_Guide.docx`, the Exam 2 counterpart of the first-test guide, with summaries, 25 review questions, an answer key, and links to the Exam 2 game.
 - Open `index.html` in a browser, or serve the folder as static files. No install or build step is needed.
 
+
+## Exam 3 review
+
+- **`millionaire-exam3.html`**: Exam 3 edition of Who Wants to Be a Brewmaster?, with the same ladder, lifelines, and safe havens as the Exam 2 game.
+- **`questions-exam3.js`**: 80 practice questions, with 16 at each difficulty (1–5), covering hop history and plant biology, hop chemistry and bitterness, hops in the brewery, secondary metabolites and antimicrobials, hop breeding, alcohol metabolism, and the effects of alcohol. Each explanation cites the lecture and slide.
+- Sources: Lecture 12 (Hops), Lecture 13 (More Hops), Lecture 16 (Hop Breeding), Lecture 17 (Metabolism of Alcohol), and Lecture 18 (Long-term effects of heavy drinking). Difficulty follows the Exam 2 game, which supplied the Exam 2 questions.
+- Exam 3 scores and seen-question history use separate localStorage keys.
+- **Study guide:** `brew-mud/docs/BBMB_1200_Third_Test_Study_Guide.docx`, with summaries, 25 review questions, an answer key, and links to the Exam 3 game.
